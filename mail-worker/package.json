@@ -15,7 +15,7 @@
 		"@aws-sdk/client-s3": "^3.1169.0",
 		"dayjs": "^1.11.13",
 		"drizzle-orm": "^0.45.4",
-		"hono": "4.13.18",
+		"hono": "4.13.26",
 		"i18next": "^25.3.2",
 		"linkedom": "^0.18.10",
 		"postal-mime": "^2.4.3",
